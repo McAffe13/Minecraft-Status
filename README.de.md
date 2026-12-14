@@ -2,9 +2,34 @@
 
 [English](README.md)
 
-Eine Status-Page für Minecraft-Server, die du forken und mit deinen eigenen Servern befüllen kannst. Sie besteht nur aus statischen Dateien und läuft direkt auf GitHub Pages, ohne Build-Schritt und ohne Abhängigkeiten.
+Eine Übersicht mit fertigen Website-Vorlagen pro Branche, dazu eine Status-Page für Minecraft-Server. Alles besteht nur aus statischen Dateien und läuft direkt auf GitHub Pages, ohne Build-Schritt und ohne Abhängigkeiten.
 
-## Features
+## Branchen-Templates (Startseite)
+
+`index.html` ist die Übersicht. Jede Kachel steht für eine Branche und führt zu einer echten Beispielseite unter `templates/<branche>/`. Das Suchfeld filtert die Kacheln.
+
+| Branche | Pfad |
+| ------- | ---- |
+| Restaurant & Gastro | `templates/restaurant/` |
+| Café & Bäckerei | `templates/cafe/` |
+| Friseur & Beauty | `templates/friseur/` |
+| Zahnarzt & Praxis | `templates/zahnarzt/` |
+| Fitness & Studio | `templates/fitness/` |
+| Handwerk & Elektro | `templates/handwerk/` |
+| Hotel & Pension | `templates/hotel/` |
+| Autowerkstatt | `templates/werkstatt/` |
+
+Alle Vorlagen nutzen `assets/css/template.css`. Die eigenen Farben stehen im `<body>`-Tag: `--brand`, `--brand-2` und `--soft`.
+
+**Eine Branche hinzufügen:**
+
+1. Ordner `templates/<name>/` anlegen und `index.html` aus einem vorhandenen Template kopieren.
+2. Texte, Preise und die drei Farben anpassen.
+3. In `index.html` eine Kachel ergänzen: Link, Farben im `style`, `data-search` mit Suchwörtern und den Text der Kachel.
+
+Die Minecraft-Statusseite aus diesem Repository liegt unter `status.html`. Die Abschnitte unten beschreiben sie.
+
+## Features der Statusseite (`status.html`)
 
 - Live-Status für beliebig viele Server (Java und Bedrock) über [mcstatus.io](https://mcstatus.io) und [mcsrvstat.us](https://mcsrvstat.us). Meldet einer der beiden "online", gilt der Server als online, so fallen auch Server wie Hypixel nicht fälschlich durch, die einzelne Dienste blockieren
 - Spielerzahl mit Auslastungsbalken, Version, MOTD, Server-Icon und Spielerliste

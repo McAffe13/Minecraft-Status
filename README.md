@@ -2,9 +2,34 @@
 
 [Deutsch](README.de.md)
 
-A status page for Minecraft servers that you can fork and fill with your own servers. It is made of static files only and runs directly on GitHub Pages, with no build step and no dependencies.
+An overview of ready-made website templates per industry, plus a status page for Minecraft servers. It is made of static files only and runs directly on GitHub Pages, with no build step and no dependencies.
 
-## Features
+## Industry templates (start page)
+
+`index.html` is the overview. Each tile stands for one industry and leads to a real example page under `templates/<industry>/`. The search field filters the tiles.
+
+| Industry | Path |
+| -------- | ---- |
+| Restaurant & food | `templates/restaurant/` |
+| Café & bakery | `templates/cafe/` |
+| Hair & beauty | `templates/friseur/` |
+| Dentist practice | `templates/zahnarzt/` |
+| Fitness studio | `templates/fitness/` |
+| Trades & electric | `templates/handwerk/` |
+| Hotel & guesthouse | `templates/hotel/` |
+| Car workshop | `templates/werkstatt/` |
+
+All templates use `assets/css/template.css`. Their colours are set in the `<body>` tag: `--brand`, `--brand-2` and `--soft`.
+
+**Add an industry:**
+
+1. Create `templates/<name>/` and copy `index.html` from an existing template.
+2. Change the texts, prices and the three colours.
+3. Add a tile in `index.html`: link, colours in `style`, `data-search` keywords and the tile text.
+
+The Minecraft status page from this repository is at `status.html`. The sections below describe it.
+
+## Status page features (`status.html`)
 
 - Live status for any number of servers (Java and Bedrock) from [mcstatus.io](https://mcstatus.io) and [mcsrvstat.us](https://mcsrvstat.us). If either reports "online", the server counts as online, so servers like Hypixel that block individual services are not shown as offline by mistake
 - Player count with a capacity bar, version, MOTD, server icon and player list

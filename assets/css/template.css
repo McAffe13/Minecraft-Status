@@ -162,6 +162,16 @@ svg { flex: none; }
 .contact a { color: var(--brand); text-decoration: none; font-weight: 600; }
 .contact p + p { margin-top: .6rem; }
 
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .86em;
+  background: #eef1f6;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: .1em .35em;
+  word-break: break-all;
+}
+
 /* ---------- Closing call to action ---------- */
 .cta { padding-block: 3.5rem; }
 .cta-inner {

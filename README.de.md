@@ -2,26 +2,26 @@
 
 [English](README.md)
 
-Eine Übersicht mit fertigen Website-Vorlagen pro Branche, dazu eine Status-Page für Minecraft-Server. Alles besteht nur aus statischen Dateien und läuft direkt auf GitHub Pages, ohne Build-Schritt und ohne Abhängigkeiten.
+Eine Übersicht mit fertigen Website-Vorlagen für Minecraft-Projekte, dazu eine Status-Page für Minecraft-Server. Alles besteht nur aus statischen Dateien und läuft direkt auf GitHub Pages, ohne Build-Schritt und ohne Abhängigkeiten.
 
-## Branchen-Templates (Startseite)
+## Minecraft-Website-Vorlagen (Startseite)
 
-`index.html` ist die Übersicht. Jede Kachel steht für eine Branche und führt zu einer echten Beispielseite unter `templates/<branche>/`. Das Suchfeld filtert die Kacheln.
+`index.html` ist die Übersicht. Jede Kachel steht für einen Typ Minecraft-Website und führt zu einer echten Beispielseite unter `templates/<typ>/`. Das Suchfeld filtert die Kacheln.
 
-| Branche | Pfad |
+| Vorlage | Pfad |
 | ------- | ---- |
-| Restaurant & Gastro | `templates/restaurant/` |
-| Café & Bäckerei | `templates/cafe/` |
-| Friseur & Beauty | `templates/friseur/` |
-| Zahnarzt & Praxis | `templates/zahnarzt/` |
-| Fitness & Studio | `templates/fitness/` |
-| Handwerk & Elektro | `templates/handwerk/` |
-| Hotel & Pension | `templates/hotel/` |
-| Autowerkstatt | `templates/werkstatt/` |
+| Server-Startseite | `templates/server/` |
+| Netzwerk & Minigames | `templates/netzwerk/` |
+| Server-Shop & Ränge | `templates/shop/` |
+| SMP & Community | `templates/smp/` |
+| Modpack & Download | `templates/modpack/` |
+| Builder-Portfolio | `templates/builder/` |
+| Turnier & Event | `templates/turnier/` |
+| Wiki & Guides | `templates/wiki/` |
 
 Alle Vorlagen nutzen `assets/css/template.css`. Die eigenen Farben stehen im `<body>`-Tag: `--brand`, `--brand-2` und `--soft`.
 
-**Eine Branche hinzufügen:**
+**Eine Vorlage hinzufügen:**
 
 1. Ordner `templates/<name>/` anlegen und `index.html` aus einem vorhandenen Template kopieren.
 2. Texte, Preise und die drei Farben anpassen.

@@ -2,26 +2,26 @@
 
 [Deutsch](README.de.md)
 
-An overview of ready-made website templates per industry, plus a status page for Minecraft servers. It is made of static files only and runs directly on GitHub Pages, with no build step and no dependencies.
+An overview of ready-made website templates for Minecraft projects, plus a status page for Minecraft servers. It is made of static files only and runs directly on GitHub Pages, with no build step and no dependencies.
 
-## Industry templates (start page)
+## Minecraft website templates (start page)
 
-`index.html` is the overview. Each tile stands for one industry and leads to a real example page under `templates/<industry>/`. The search field filters the tiles.
+`index.html` is the overview. Each tile stands for one type of Minecraft website and leads to a real example page under `templates/<type>/`. The search field filters the tiles.
 
-| Industry | Path |
+| Template | Path |
 | -------- | ---- |
-| Restaurant & food | `templates/restaurant/` |
-| Café & bakery | `templates/cafe/` |
-| Hair & beauty | `templates/friseur/` |
-| Dentist practice | `templates/zahnarzt/` |
-| Fitness studio | `templates/fitness/` |
-| Trades & electric | `templates/handwerk/` |
-| Hotel & guesthouse | `templates/hotel/` |
-| Car workshop | `templates/werkstatt/` |
+| Server landing page | `templates/server/` |
+| Network & minigames | `templates/netzwerk/` |
+| Server shop & ranks | `templates/shop/` |
+| SMP & community | `templates/smp/` |
+| Modpack & download | `templates/modpack/` |
+| Builder portfolio | `templates/builder/` |
+| Tournament & event | `templates/turnier/` |
+| Wiki & guides | `templates/wiki/` |
 
 All templates use `assets/css/template.css`. Their colours are set in the `<body>` tag: `--brand`, `--brand-2` and `--soft`.
 
-**Add an industry:**
+**Add a template:**
 
 1. Create `templates/<name>/` and copy `index.html` from an existing template.
 2. Change the texts, prices and the three colours.

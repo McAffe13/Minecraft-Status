@@ -25,7 +25,7 @@
       if (match) visible++;
     });
 
-    count.textContent = visible === 1 ? "1 Branche" : `${visible} Branchen`;
+    count.textContent = visible === 1 ? "1 Vorlage" : `${visible} Vorlagen`;
     empty.hidden = visible !== 0;
   }
 
